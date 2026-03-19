@@ -1,0 +1,7 @@
+Clicking element: ('xpath', "//button[@type='submit']")
+Total menus found: 12
+Menus: ['Admin', 'PIM', 'Leave', 'Time', 'Recruitment', 'My Info', 'Performance', 'Dashboard']
+Clicking element: ('xpath', "//div[@class='oxd-topbar-header-userarea']//img")
+Clicking element: ('xpath', "//a[text()='Logout']")
+Clicking element: ('xpath', "//button[@type='submit']")
+Clicking element: ('xpath', "//button[@type='submit']")

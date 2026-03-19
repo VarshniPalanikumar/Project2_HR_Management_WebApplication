@@ -1,0 +1,2 @@
+Clicking element: ('xpath', "//button[@type='submit']")
+Clicking element: ('xpath', "//div[@class='oxd-sidepanel-body']//ul//li//span[text()='My Info']")

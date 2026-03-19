@@ -1,0 +1,1 @@
+{"uuid": "7203361d-ed99-4f30-b42a-4d00fc342756", "befores": [{"name": "pytestbdd_stepdef_when_User login with \"{username}\" and \"{password}\" and navigate to dashboard page", "status": "passed", "start": 1773917289417, "stop": 1773917289417}], "start": 1773917289417, "stop": 1773917360728}

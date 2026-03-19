@@ -1,0 +1,2 @@
+Clicking element: ('xpath', "//div[@class='orangehrm-login-forgot']//p")
+Clicking element: ('xpath', "//div[contains(@class,'forgot-password-button')]//button[@type='submit']")

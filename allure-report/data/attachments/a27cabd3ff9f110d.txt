@@ -1,0 +1,7 @@
+Clicking element: ('xpath', "//button[@type='submit']")
+Clicking element: ('xpath', "//div[@class='oxd-topbar-header-userarea']//img")
+Clicking element: ('xpath', "//a[text()='Logout']")
+Clicking element: ('xpath', "//button[@type='submit']")
+Login failed for manager@guvi.in with error: Invalid credentials
+Clicking element: ('xpath', "//button[@type='submit']")
+Login failed for user3 with error: Invalid credentials
